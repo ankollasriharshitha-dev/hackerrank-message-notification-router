@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,notify,payment,Verified bank business (HDFC Bank) with matching domain and active user relationship (active_bank_account).,0.88,message_0243;message_0102;message_0101;message_0011;message_0076
+msg_091,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0238;message_0320;message_0047;message_0218;message_0397
+msg_090,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0339;message_0338
+msg_048,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0151;message_0097;message_0067;message_0130;message_0216
+msg_040,mute,spam,Message forwarded 7 times with scam signals present: medium_forward_count.,0.8,message_0136;message_0158;message_0083;message_0034;message_0135
+msg_075,digest,promotion,User opted out of promotions from 'business_061' on nan.,0.9,message_0206;message_0294;message_0205;message_0293;message_0295
+msg_005,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0382;message_0065;message_0049;message_0231;message_0066
+msg_104,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0383;message_0224;message_0232;message_0050;message_0335
+msg_069,mute,spam,Message forwarded 11 times with scam signals present: high_forward_count.,0.8,message_0080;message_0177;message_0193;message_0042;message_0194
+msg_107,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0213;message_0199;message_0195;message_0056;message_0235
+msg_070,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0369;message_0213;message_0199;message_0085;message_0056
+msg_003,digest,promotion,User opted out of promotions from 'business_001' on nan.,0.9,message_0400;message_0031;message_0061;message_0267;message_0027
+msg_099,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0227;message_0249;message_0250;message_0006;message_0055
+msg_008,notify,business_update,No suppression rules matched. Delivering notification.,0.6,message_0296;message_0072;message_0071;message_0297;message_0298
+msg_092,digest,promotion,No prior interaction history with 'business_076'. Routing to digest to avoid cold-spam notifications.,0.72,message_0346;message_0344;message_0345;message_0385;message_0384
+msg_060,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0284;message_0176;message_0375;message_0404;message_0159
+msg_004,digest,promotion,User opted out of promotions from 'business_004' on nan.,0.9,message_0246;message_0005;message_0245;message_0064;message_0394
+msg_030,digest,unknown,User has muted group 'group_005'. Delivering silently.,0.95,message_0115;message_0335;message_0050;message_0383;message_0232
+msg_045,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0027;message_0061;message_0400;message_0031;message_0230
+msg_052,digest,promotion,No prior interaction history with 'business_064'. Routing to digest to avoid cold-spam notifications.,0.72,message_0208;message_0207;message_0159;message_0286;message_0160
+msg_009,digest,unknown,User has muted group 'group_018'. Delivering silently.,0.95,message_0074;message_0073;message_0032;message_0261;message_0260
+msg_071,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0197
+msg_016,digest,scam,"Medium scam risk (score=0.40). Holding for digest. Rules: urgent_money_request, phishing_keywords.",0.56,message_0024;message_0148;message_0251;message_0147;message_0407
+msg_065,notify,business_update,No suppression rules matched. Delivering notification.,0.6,message_0261;message_0260;message_0032;message_0185;message_0262
+msg_038,mute,spam,"Message forwarded 10 times with scam signals present: urgent_money_request, high_forward_count.",0.8,message_0131;message_0341;message_0408;message_0342;message_0132
+msg_086,notify,business_update,No suppression rules matched. Delivering notification.,0.6,none
+msg_014,digest,promotion,User opted out of promotions from 'business_094' on 2026-07-17 23:55.,0.9,message_0258;message_0017;message_0018;message_0083;message_0084
+msg_094,digest,promotion,No prior interaction history with 'business_012'. Routing to digest to avoid cold-spam notifications.,0.72,message_0356;message_0048;message_0357;message_0223;message_0204
+msg_029,mute,spam,Message forwarded 8 times with scam signals present: medium_forward_count.,0.8,message_0095;message_0113;message_0332;message_0049;message_0401
+msg_105,mute,spam,Message forwarded 7 times with scam signals present: medium_forward_count.,0.8,message_0373;message_0233;message_0122;message_0121;message_0278
+msg_002,notify,event,No suppression rules matched. Delivering notification.,0.6,message_0003;message_0059;message_0169;message_0266;message_0027
+msg_010,digest,promotion,User opted out of promotions from 'business_096' on nan.,0.9,message_0011;message_0242;message_0075;message_0076;message_0243
+msg_078,mute,spam,Message forwarded 10 times with scam signals present: high_forward_count.,0.8,message_0220;message_0223;message_0163;message_0204;message_0211
+msg_013,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0341;message_0342;message_0408;message_0081;message_0343
+msg_018,mute,spam,"Message forwarded 9 times with scam signals present: lottery_prize_scam, medium_forward_count.",0.8,message_0026;message_0011;message_0242;message_0075;message_0092
+msg_044,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0143;message_0228;message_0362;message_0222;message_0250
+msg_032,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0119;message_0285;message_0374;message_0175;message_0160
+msg_106,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0234;message_0376;message_0293;message_0294;message_0205
+msg_006,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0067;message_0097;message_0029;message_0044;message_0098
+msg_109,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0151;message_0097;message_0067;message_0130;message_0216
+msg_108,digest,promotion,No prior interaction history with 'business_062'. Routing to digest to avoid cold-spam notifications.,0.72,message_0094;message_0093;message_0277;message_0276;message_0275
+msg_019,digest,promotion,No prior interaction history with 'business_062'. Routing to digest to avoid cold-spam notifications.,0.72,message_0277;message_0275;message_0276;message_0070;message_0236
+msg_088,digest,unknown,User has muted group 'group_005'. Delivering silently.,0.95,none
+msg_056,digest,unknown,User has muted group 'group_001'. Delivering silently.,0.95,message_0217;message_0226;message_0240;message_0139;message_0057
+msg_027,notify,business_update,No suppression rules matched. Delivering notification.,0.6,message_0007;message_0033;message_0272;message_0021;message_0022
+msg_050,digest,promotion,User opted out of promotions from 'business_032' on nan.,0.9,message_0279;message_0278;message_0155;message_0372;message_0409
+msg_083,notify,unknown,No suppression rules matched. Delivering notification.,0.6,none
+msg_063,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0364;message_0254;message_0365;message_0255;message_0209
+msg_033,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0372;message_0121;message_0279;message_0122;message_0278
+msg_061,mute,spam,Message forwarded 8 times with scam signals present: medium_forward_count.,0.8,message_0080;message_0177;message_0193;message_0247;message_0079
+msg_020,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0333;message_0049;message_0096;message_0114
+msg_017,digest,urgent,User has muted group 'group_005'. Delivering silently.,0.95,message_0319;message_0317;message_0090;message_0089
+msg_058,mute,spam,Message forwarded 10 times with scam signals present: high_forward_count.,0.8,message_0039;message_0040;message_0241;message_0078;message_0124
+msg_026,digest,scam,"Medium scam risk (score=0.40). Holding for digest. Rules: fake_payment_request, phishing_keywords.",0.56,message_0032;message_0260;message_0261;message_0107;message_0262
+msg_047,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0001;message_0215;message_0179;message_0098;message_0129
+msg_046,digest,scam,"Medium scam risk (score=0.44). Holding for digest. Rules: otp_scam, phishing_keywords.",0.576,message_0148;message_0024;message_0407;message_0251;message_0253
+msg_042,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0140;message_0058;message_0028;message_0217;message_0239
+msg_079,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0369;message_0221;message_0023;message_0045;message_0213
+msg_098,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0226;message_0359;message_0239;message_0004;message_0217
+msg_037,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0001;message_0237;message_0271;message_0020;message_0410
+msg_007,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0275;message_0276;message_0277;message_0070;message_0236
+msg_085,digest,promotion,No prior interaction history with 'business_033'. Routing to digest to avoid cold-spam notifications.,0.72,none
+msg_001,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0057;message_0139;message_0240;message_0217;message_0028
+msg_021,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0098;message_0068;message_0270;message_0029;message_0179
+msg_028,digest,promotion,User opted out of promotions from 'business_092' on 2026-07-17 23:55.,0.9,message_0034;message_0402;message_0257;message_0112;message_0104
+msg_012,mute,spam,Message forwarded 9 times with scam signals present: medium_forward_count.,0.8,message_0194;message_0178;message_0247;message_0079;message_0177
+msg_064,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0087;message_0201;message_0183;message_0252;message_0162
+msg_103,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0065;message_0382;message_0049;message_0231;message_0066
+msg_031,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0222;message_0248;message_0036;message_0227;message_0117
+msg_057,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0169;message_0059;message_0003;message_0400;message_0031
+msg_087,digest,unknown,User has muted group 'group_022'. Delivering silently.,0.95,none
+msg_067,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0098;message_0068;message_0029;message_0044;message_0237
+msg_039,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0364;message_0365;message_0051;message_0255;message_0403
+msg_082,notify,unknown,No suppression rules matched. Delivering notification.,0.6,none
+msg_066,digest,promotion,User opted out of promotions from 'business_067' on 2026-07-17 23:55.,0.9,message_0257;message_0402;message_0052;message_0034;message_0112
+msg_049,notify,business_update,No suppression rules matched. Delivering notification.,0.6,message_0154;message_0291;message_0153;message_0290
+msg_015,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0023;message_0045;message_0221;message_0412;message_0213
+msg_051,digest,promotion,User opted out of promotions from 'business_003' on 2026-07-17 23:55.,0.9,message_0257;message_0402;message_0052;message_0034;message_0112
+msg_097,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0359;message_0004;message_0054;message_0239;message_0225
+msg_089,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0299;message_0396;message_0301;message_0300
+msg_053,mute,spam,Message forwarded 6 times with scam signals present: medium_forward_count.,0.8,message_0161;message_0253;message_0411;message_0162;message_0252
+msg_059,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0221;message_0263;message_0264;message_0053;message_0412
+msg_024,digest,promotion,User opted out of promotions from 'business_003' on 2026-07-17 23:55.,0.9,message_0257;message_0402;message_0052;message_0034;message_0112
+msg_072,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0045;message_0023;message_0213;message_0053;message_0199
+msg_036,digest,promotion,No prior interaction history with 'business_097'. Routing to digest to avoid cold-spam notifications.,0.72,message_0283;message_0281;message_0127;message_0125;message_0282
+msg_076,digest,promotion,No prior interaction history with 'business_064'. Routing to digest to avoid cold-spam notifications.,0.72,message_0208;message_0207;message_0159;message_0286;message_0160
+msg_055,digest,urgent,User notification fatigue detected (dismiss rate=73%). Non-personal message routed to digest.,0.65,message_0166;message_0398;message_0347;message_0349;message_0348
+msg_102,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0230;message_0371;message_0062;message_0059;message_0027
+msg_080,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0216;message_0130;message_0180;message_0150;message_0190
+msg_093,digest,scam,"Medium scam risk (score=0.44). Holding for digest. Rules: otp_scam, phishing_keywords.",0.576,message_0398;message_0348;message_0347;message_0349;message_0387
+msg_034,mute,spam,"Message forwarded 11 times with scam signals present: urgent_money_request, high_forward_count.",0.8,message_0013;message_0225;message_0054;message_0167;message_0077
+msg_035,notify,business_update,No suppression rules matched. Delivering notification.,0.6,message_0281;message_0125;message_0283;message_0127;message_0126
+msg_101,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0229;message_0370;message_0268;message_0027;message_0031
+msg_041,digest,promotion,No prior interaction history with 'business_095'. Routing to digest to avoid cold-spam notifications.,0.72,message_0137;message_0138;message_0226;message_0239;message_0004
+msg_011,mute,spam,Message forwarded 8 times with scam signals present: medium_forward_count.,0.8,message_0123;message_0077;message_0171;message_0014;message_0241
+msg_110,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0238;message_0320;message_0047;message_0380;message_0397
+msg_095,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0201;message_0087;message_0183;message_0252;message_0184
+msg_074,mute,spam,Message forwarded 7 times with scam signals present: medium_forward_count.,0.8,message_0203;message_0204;message_0389;message_0358;message_0223
+msg_073,mute,spam,"Message forwarded 9 times with scam signals present: urgent_money_request, medium_forward_count.",0.8,message_0147;message_0252;message_0202;message_0253;message_0184
+msg_054,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0389;message_0220;message_0163;message_0211;message_0203
+msg_068,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0191
+msg_100,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0362;message_0228;message_0117;message_0249;message_0055
+msg_062,mute,spam,Message forwarded 7 times with scam signals present: medium_forward_count.,0.8,message_0043;message_0129;message_0179;message_0215;message_0149
+msg_096,notify,personal,Personal message from a known contact. No scam signals.,0.92,message_0353;message_0354
+msg_043,mute,spam,Message forwarded 11 times with scam signals present: high_forward_count.,0.8,message_0097;message_0067;message_0270;message_0151;message_0216
+msg_077,notify,unknown,No suppression rules matched. Delivering notification.,0.6,message_0051;message_0364;message_0403;message_0037;message_0365
+msg_081,notify,unknown,No suppression rules matched. Delivering notification.,0.6,none
+msg_025,notify,payment,Verified ecommerce_delivery business (Amazon India) with matching domain and active user relationship (recent_grocery_delivery).,0.88,message_0239;message_0004;message_0105;message_0217;message_0028
+msg_084,digest,promotion,User opted out of promotions from 'business_002' on 2026-07-17 23:55.,0.9,none
+msg_022,notify,urgent,No suppression rules matched. Delivering notification.,0.6,message_0151;message_0270;message_0099;message_0068;message_0098
