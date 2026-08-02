@@ -31,8 +31,17 @@ _MODEL_NAME = "gemini-2.5-flash"
 _VALID_ACTIONS: frozenset[str] = frozenset({"notify", "digest", "mute"})
 _VALID_MESSAGE_TYPES: frozenset[str] = frozenset(
     {
-        "personal", "group", "business_transactional",
-        "business_promotional", "scam", "spam", "unknown",
+        "personal",
+    "urgent",
+    "event",
+    "payment",
+    "business_update",
+    "promotion",
+    "greeting",
+    "forward",
+    "spam",
+    "scam",
+    "unknown",
     }
 )
 
